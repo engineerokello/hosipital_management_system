@@ -1,0 +1,44 @@
+# =========================
+# C++ Build Files
+# =========================
+*.exe
+*.out
+*.o
+*.obj
+*.gch
+*.pch
+
+# =========================
+# CMake Files (if used)
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# IDE-specific folders
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# Logs and temporary files
+# =========================
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+
+# =========================
+# OS-specific files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Ignore README backup if any
+# =========================
+*~ 
