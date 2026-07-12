@@ -30,6 +30,5 @@ hospital-management-system/
 │── hospital_management.cpp
 │── README.md
 
-## Author
-Your Name Here
+## Author 
 Okello Brian 
