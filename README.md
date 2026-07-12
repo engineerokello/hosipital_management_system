@@ -2,7 +2,7 @@
 
 ## 📌 Description
 This is a C++ project that simulates a hospital management system using Object-Oriented Programming (OOP) principles.
-
+g
 ## 🎯 Features
 - Patient registration
 - Doctor registration
@@ -32,3 +32,4 @@ hospital-management-system/
 
 ## Author
 Your Name Here
+Okello Brian 
